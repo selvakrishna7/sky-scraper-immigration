@@ -22,8 +22,8 @@ const EMAILJS_PUBLIC_KEY = "jKB6LgBANt8v7BzFr";
 // ========================================
 const BUSINESS_EMAIL = "skyscraperimmigration.ind@gmail.com";
 
-const PRIMARY_PHONE = "+90252 82729";
-const SECONDARY_PHONE = "+919361100852"; // Replace with your actual number
+const PRIMARY_PHONE = "+91 90252 82729";
+// const SECONDARY_PHONE = "+919361100852"; // Replace with your actual number
 
 const WHATSAPP_URL =
   "https://wa.me/919025282729?text=Hello%20Sky%20Scraper%20Immigration!%20I%20would%20like%20to%20know%20more%20about%20your%20visa%20services.";
@@ -175,8 +175,8 @@ export default function Contact() {
                 </span>
 
                 <span className="contact-detail-text">
-                  <small>Primary Contact</small>
-                  <strong>+91 93611 00852</strong>
+                  <small>Contact</small>
+                  <strong>+91 90252 82729</strong>
                 </span>
 
                 <ArrowUpRight
@@ -186,7 +186,7 @@ export default function Contact() {
               </a>
 
               {/* SECONDARY PHONE */}
-              <a
+              {/* <a
                 href={`tel:${SECONDARY_PHONE}`}
                 className="contact-detail contact-phone-item"
               >
@@ -203,7 +203,7 @@ export default function Contact() {
                   className="contact-detail-arrow"
                   size={18}
                 />
-              </a>
+              </a> */}
 
             </div>
 
