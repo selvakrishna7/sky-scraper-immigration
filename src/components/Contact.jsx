@@ -20,13 +20,13 @@ const EMAILJS_PUBLIC_KEY = "jKB6LgBANt8v7BzFr";
 // ========================================
 // BUSINESS CONTACT INFORMATION
 // ========================================
-const BUSINESS_EMAIL = "skyscraperimmigration.ind@gmail.com";
+const BUSINESS_EMAIL = "sri@gmail.com";
 
-const PRIMARY_PHONE = "+91 90252 82729";
+const PRIMARY_PHONE = "+91 93449 02729";
 // const SECONDARY_PHONE = "+919361100852"; // Replace with your actual number
 
 const WHATSAPP_URL =
-  "https://wa.me/919025282729?text=Hello%20Sky%20Scraper%20Immigration!%20I%20would%20like%20to%20know%20more%20about%20your%20visa%20services.";
+  "https://wa.me/9344902729?text=Hello%20Sky%20Scraper%Career-Hub!%20I%20would%20like%20to%20know%20more%20about%20your%20visa%20services.";
 
 const INSTAGRAM_URL =
   "https://www.instagram.com/sky.scraper_immigrations?dlrf=dWxveDdtcHdwMjBk";
@@ -135,7 +135,7 @@ export default function Contact() {
           </h2>
 
           <p className="contact-description">
-            Have questions about your immigration journey? Tell us
+            Have questions about your Career Hub journey? Tell us
             about your plans. Our team will help you explore the next
             steps toward your international future.
           </p>
@@ -176,7 +176,7 @@ export default function Contact() {
 
                 <span className="contact-detail-text">
                   <small>Contact</small>
-                  <strong>+91 90252 82729</strong>
+                  <strong>+91 93449 02729</strong>
                 </span>
 
                 <ArrowUpRight
@@ -394,7 +394,7 @@ export default function Contact() {
               <textarea
                 id="contact-message"
                 name="message"
-                placeholder="Share your questions or immigration plans..."
+                placeholder="Share your questions or Career Hub plans..."
                 rows={4}
                 value={formData.message}
                 onChange={handleChange}

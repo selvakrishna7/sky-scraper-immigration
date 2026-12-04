@@ -25,14 +25,14 @@ function Navbar() {
       <div className="navbar-container">
       <a href="#home" className="brand-logo" onClick={closeMenu}>
                 <img
-                    src="https://res.cloudinary.com/jxdw7zfo/image/upload/v1792920760/WhatsApp_Image_2026-10-25_at_2.45.05_PM.jpg"
-                    alt="Sky Scraper Immigration Logo"
+                    src="https://res.cloudinary.com/kwblm5fy/image/upload/f_auto,q_auto/Company_Logo"
+                    alt="Sky Scraper Career Hub Logo"
                     className="brand-image"
                 />
 
                 <span className="brand-copy">
                     <strong>SKY SCRAPER</strong>
-                    <small>IMMIGRATION</small>
+                    <small>Career Hub</small>
                 </span>
                 </a>
 

@@ -21,7 +21,7 @@ function Home() {
 
           <p className="home-description">
             Your ambitions deserve a world of possibilities. Explore
-            international opportunities with personalized immigration
+            international opportunities with personalized Career Hub
             guidance built around your plans, goals, and next chapter.
           </p>
 

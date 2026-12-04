@@ -5,7 +5,7 @@ import "./FAQ.css";
 
 const questions = [
   {
-    question: "What services does SKY SCRAPER IMMIGRATION offer?",
+    question: "What services does SKY SCRAPER Career Hub offer?",
     answer:
       "We provide guidance related to work permits, visitor visas, business visas, student visas, and permanent residency pathways. The services available depend on your destination and circumstances.",
   },
@@ -22,12 +22,12 @@ const questions = [
   {
     question: "How long does a visa application take?",
     answer:
-      "Processing times vary according to the country, visa category, application details, and the relevant immigration authority. Always check the latest official processing information for your application.",
+      "Processing times vary according to the country, visa category, application details, and the relevant Career Hub authority. Always check the latest official processing information for your application.",
   },
   {
     question: "Can you guarantee visa approval?",
     answer:
-      "No. Visa decisions are made by the relevant immigration authorities. We can help you understand requirements and prepare your application, but approval cannot be guaranteed.",
+      "No. Visa decisions are made by the relevant Career Hub authorities. We can help you understand requirements and prepare your application, but approval cannot be guaranteed.",
   },
   {
     question: "How can I start a consultation?",

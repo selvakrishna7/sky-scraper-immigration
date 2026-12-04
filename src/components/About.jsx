@@ -120,8 +120,8 @@ function About() {
             </p>
 
             <p className="about-description">
-              At <strong>SKY SCRAPER IMMIGRATION</strong>, we help individuals
-              and families explore international visa and immigration
+              At <strong>SKY SCRAPER Career Hub</strong>, we help individuals
+              and families explore international visa and Career Hub
               pathways through personalized guidance, clear communication,
               and thoughtful preparation. Our aim is to help you understand
               your options and approach your next steps with greater clarity.

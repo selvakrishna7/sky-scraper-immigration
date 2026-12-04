@@ -17,13 +17,13 @@ function Footer() {
 
               <span>
                 <strong>SKY SCRAPER</strong>
-                <small>IMMIGRATION</small>
+                <small>Career Hub</small>
               </span>
             </a>
 
             <p>
               Helping you explore international opportunities through
-              personalized visa and immigration guidance.
+              personalized visa and Career Hub guidance.
             </p>
           </div>
 
@@ -58,16 +58,16 @@ function Footer() {
 
         <div className="footer-bottom">
           <p>
-            © {currentYear} SKY SCRAPER IMMIGRATION. All rights reserved.
+            © {currentYear} SKY SCRAPER Career Hub. All rights reserved.
           </p>
 
           <a href="#home">Back to top ↑</a>
         </div>
 
         <p className="footer-disclaimer">
-          Immigration information and guidance are subject to applicable
+        Career Hub information and guidance are subject to applicable
           laws and government requirements. Visa decisions are made by the
-          relevant authorities. No approval or immigration outcome is
+          relevant authorities. No approval or Career Hub outcome is
           guaranteed.
         </p>
       </div>

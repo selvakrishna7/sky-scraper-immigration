@@ -363,7 +363,7 @@ function Destinations() {
         <p className="destinations-disclaimer">
           Visa eligibility, requirements, and decisions depend on the
           destination country's rules and relevant authorities. No visa
-          or immigration outcome is guaranteed.
+          or Career Hub outcome is guaranteed.
         </p>
       </div>
     </section>
