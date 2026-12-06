@@ -29,7 +29,7 @@ const WHATSAPP_URL =
   "https://wa.me/9344902729?text=Hello%20Sky%20Scraper%Career-Hub!%20I%20would%20like%20to%20know%20more%20about%20your%20visa%20services.";
 
 const INSTAGRAM_URL =
-  "https://www.instagram.com/sky.scraper_immigrations?dlrf=dWxveDdtcHdwMjBk";
+  "https://www.instagram.com/sky_scraper_career_hub?bqrl=MXNjdGg0dXJlM2MyZA%3D%3D&utm_source=qr";
 
 // ========================================
 // CONTACT COMPONENT
