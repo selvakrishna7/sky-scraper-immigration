@@ -20,7 +20,7 @@ const EMAILJS_PUBLIC_KEY = "jKB6LgBANt8v7BzFr";
 // ========================================
 // BUSINESS CONTACT INFORMATION
 // ========================================
-const BUSINESS_EMAIL = "sri@gmail.com";
+const BUSINESS_EMAIL = "info@skyscraperimmigration.com";
 
 const PRIMARY_PHONE = "+91 93449 02729";
 // const SECONDARY_PHONE = "+919361100852"; // Replace with your actual number
@@ -368,6 +368,11 @@ export default function Contact() {
               >
                 <option value="">Choose your destination</option>
                 <option value="Netherlands">Netherlands</option>
+                <option value="UK">UK</option>
+                <option value="north Macedonia">north Macedonia</option>
+                <option value="America">America</option>
+                <option value="Paris">Paris</option>
+                <option value="Canada">Canada</option>
                 <option value="Norway">Norway</option>
                 <option value="Ireland">Ireland</option>
                 <option value="Luxembourg">Luxembourg</option>

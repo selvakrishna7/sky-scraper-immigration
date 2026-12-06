@@ -1,3 +1,4 @@
+
 import { useParams, Link } from "react-router-dom";
 import {
   ArrowLeft,
@@ -23,7 +24,7 @@ const jobVacancies = [
   "Caregiver / Nursing Assistant",
   "Kitchen Assistant",
   "Construction Worker",
-  "Warehouse Supervisor",   
+  "Warehouse Supervisor",
 ];
 
 const countries = {
@@ -35,6 +36,56 @@ const countries = {
       "https://images.unsplash.com/photo-1512470876302-972faa2aa9a4?auto=format&fit=crop&w=1800&q=90",
     introduction:
       "Explore job opportunities in the Netherlands and contact our team to discuss your employment interests and relevant requirements.",
+  },
+
+  paris: {
+    name: "Paris",
+    flag: "🇫🇷",
+    code: "FR",
+    image:
+      "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1800&q=90",
+    introduction:
+      "Explore potential job opportunities in Paris and discuss employment pathways and relevant work authorisation requirements with our team.",
+  },
+
+  "united-kingdom": {
+    name: "United Kingdom",
+    flag: "🇬🇧",
+    code: "UK",
+    image:
+      "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=1800&q=90",
+    introduction:
+      "Explore potential job opportunities in the United Kingdom and understand the employment and visa requirements relevant to your situation.",
+  },
+
+  "north-macedonia": {
+    name: "North Macedonia",
+    flag: "🇲🇰",
+    code: "MK",
+    image:
+      "https://images.unsplash.com/photo-1603565816030-6b389eeb23cb?auto=format&fit=crop&w=1800&q=90",
+    introduction:
+      "Discover employment possibilities in North Macedonia and discuss available job categories and relevant work authorisation requirements with our team.",
+  },
+
+  "united-states": {
+    name: "United States",
+    flag: "🇺🇸",
+    code: "US",
+    image:
+      "https://images.unsplash.com/photo-1485738422979-f5c462d49f74?auto=format&fit=crop&w=1800&q=90",
+    introduction:
+      "Explore potential employment opportunities in the United States and learn about the requirements that may apply to your employment plans.",
+  },
+
+  canada: {
+    name: "Canada",
+    flag: "🇨🇦",
+    code: "CA",
+    image:
+      "https://images.unsplash.com/photo-1517935706615-2717063c2225?auto=format&fit=crop&w=1800&q=90",
+    introduction:
+      "Discover job opportunities in Canada and discuss employment pathways and relevant work permit requirements with our team.",
   },
 
   norway: {
@@ -95,16 +146,6 @@ const countries = {
       "https://images.unsplash.com/photo-1513622470522-26c3c8a854bc?auto=format&fit=crop&w=1800&q=90",
     introduction:
       "Explore job opportunities in Denmark and discuss your preferred employment pathway with our team.",
-  },
-
-  france: {
-    name: "France",
-    flag: "🇫🇷",
-    code: "FR",
-    image:
-      "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=1800&q=90",
-    introduction:
-      "Discover employment possibilities in France and learn about the requirements that may apply to your plans.",
   },
 
   germany: {
@@ -188,16 +229,13 @@ function CountryDetails() {
       <main className="country-not-found">
         <Globe2 size={44} />
 
-        <h1>Country Not Found</h1>
+        <h1>Destination Not Found</h1>
 
         <p>
           We couldn't find the destination you're looking for.
         </p>
 
-        <Link
-          to="/"
-          className="country-primary-button"
-        >
+        <Link to="/" className="country-primary-button">
           <ArrowLeft size={18} />
           Back to Destinations
         </Link>
@@ -207,6 +245,7 @@ function CountryDetails() {
 
   return (
     <main className="country-details-page">
+
       {/* COUNTRY HERO */}
       <section
         className="country-hero"
@@ -217,6 +256,7 @@ function CountryDetails() {
         <div className="country-hero-overlay" />
 
         <div className="country-hero-content">
+
           <Link
             to="/#destinations"
             className="country-back-link"
@@ -238,6 +278,7 @@ function CountryDetails() {
           <p>{country.introduction}</p>
 
           <div className="country-hero-actions">
+
             <a
               href="#country-job-vacancies"
               className="country-primary-button"
@@ -253,12 +294,14 @@ function CountryDetails() {
               <MessageCircle size={18} />
               Contact Us
             </Link>
+
           </div>
         </div>
       </section>
 
       {/* INFORMATION STRIP */}
       <section className="country-info-strip">
+
         <div>
           <Globe2 size={23} />
 
@@ -285,6 +328,7 @@ function CountryDetails() {
             <small>Contact our team for further information</small>
           </span>
         </div>
+
       </section>
 
       {/* JOB VACANCIES */}
@@ -292,7 +336,9 @@ function CountryDetails() {
         className="country-work-section"
         id="country-job-vacancies"
       >
+
         <div className="country-section-heading">
+
           <span>JOB OPPORTUNITIES · {country.code}</span>
 
           <h2>
@@ -302,9 +348,11 @@ function CountryDetails() {
           <p>
             Explore the following job categories for {country.name}.
           </p>
+
         </div>
 
         <div className="country-vacancies-list">
+
           {jobVacancies.map((job) => (
             <div
               className="country-vacancy-item"
@@ -327,10 +375,12 @@ function CountryDetails() {
 
             <span>AND MORE....</span>
           </div>
+
         </div>
 
         {/* CONSULTATION */}
         <div className="country-consultation">
+
           <div>
             <span>YOUR INTERNATIONAL JOURNEY</span>
 
@@ -345,12 +395,13 @@ function CountryDetails() {
           </div>
 
           <Link
-            to={`/#contact`}
+            to="/#contact"
             className="country-primary-button"
           >
             Enquire Now
             <ArrowRight size={18} />
           </Link>
+
         </div>
 
         {/* DISCLAIMER */}
@@ -361,6 +412,7 @@ function CountryDetails() {
           authorisation depend on the relevant country's rules and
           individual circumstances.
         </p>
+
       </section>
     </main>
   );

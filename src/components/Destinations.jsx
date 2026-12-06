@@ -21,46 +21,42 @@ const destinations = [
     flag: "🇳🇱",
     category: "EUROPE · OPPORTUNITIES",
     description: "Explore potential study, work, and travel pathways.",
-    image:
-      "https://images.unsplash.com/photo-1512470876302-972faa2aa9a4?auto=format&fit=crop&w=900&q=85",
+    image: "https://images.unsplash.com/photo-1512470876302-972faa2aa9a4?auto=format&fit=crop&w=900&q=85",
     alt: "Amsterdam canals and architecture",
   },
   {
-    name: "Norway",
-    code: "NO",
-    flag: "🇳🇴",
+    name: "United Kingdom",
+    code: "UK",
+    flag: "🇬🇧",
     category: "STUDY · WORK · TRAVEL",
-    description:
-      "Understand requirements relevant to your Norwegian plans.",
-    image:
-      "https://images.unsplash.com/photo-1531366936337-7c912a4589a7?auto=format&fit=crop&w=900&q=85",
-    alt: "Norwegian landscape beneath the northern lights",
+    description: "Discover opportunities across the United Kingdom.",
+    image: "https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=900&q=85",
+    alt: "London city and Big Ben",
   },
   {
-    name: "Ireland",
-    code: "IE",
-    flag: "🇮🇪",
-    category: "EDUCATION · CAREER",
-    description:
-      "Learn about relevant routes for education, employment, and visits.",
-    image:
-      "https://images.unsplash.com/photo-1590089415225-401ed6f9db8e?auto=format&fit=crop&w=900&q=85",
-    alt: "Irish architecture and landscape",
+    name: "North Macedonia",
+    code: "MK",
+    flag: "🇲🇰",
+    category: "EUROPE · OPPORTUNITIES",
+    description: "Explore education, employment, and travel options.",
+    image: "https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=85",
+    alt: "Mountain landscape",
   },
   {
-    name: "Luxembourg",
-    code: "LU",
-    flag: "🇱🇺",
-    category: "EUROPE · CAREER",
-    description:
-      "Explore applicable residence and work requirements.",
-    image:
-      "https://images.unsplash.com/photo-1514890547357-a9ee288728e0?auto=format&fit=crop&w=900&q=85",
-    alt: "European city architecture",
+    name: "United States",
+    code: "US",
+    flag: "🇺🇸",
+    category: "CAREER · EDUCATION",
+    description: "Explore potential opportunities in the United States.",
+    image: "https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?auto=format&fit=crop&w=900&q=85",
+    alt: "New York city skyline",
   },
 ];
 
 const moreCountries = [
+  { name: "Canada", flag: "🇨🇦", code: "CA" }, 
+  { name: "Norway", flag: "🇳🇴", code: "NO" },
+  { name: "Ireland", flag: "🇮🇪", code: "IE" },
   { name: "Austria", flag: "🇦🇹", code: "AT" },
   { name: "Belgium", flag: "🇧🇪", code: "BE" },
   { name: "Denmark", flag: "🇩🇰", code: "DK" },
