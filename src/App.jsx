@@ -17,9 +17,11 @@ import Contact from "./components/Contact";
 import Footer from "./components/Footer";
 import ServiceDetail from "./components/ServiceDetail";
 import CountryDetails from "./components/CountryDetails";
+import OfferTag from "./components/OfferTag";
 
 import "./App.css";
 
+// Scroll to top or requested section on route change
 function ScrollToTop() {
   const { pathname, hash } = useLocation();
 
@@ -29,7 +31,10 @@ function ScrollToTop() {
         const element = document.querySelector(hash);
 
         if (element) {
-          element.scrollIntoView({ behavior: "smooth" });
+          element.scrollIntoView({
+            behavior: "smooth",
+            block: "start",
+          });
         }
       };
 
@@ -45,6 +50,7 @@ function ScrollToTop() {
   return null;
 }
 
+// Main Website
 function MainWebsite() {
   return (
     <>
@@ -64,16 +70,26 @@ function MainWebsite() {
   );
 }
 
+// Application
 function App() {
   return (
     <BrowserRouter>
+      {/* Global Scroll Handler */}
       <ScrollToTop />
 
-      <Routes>
-        {/* Main website */}
-        <Route path="/" element={<MainWebsite />} />
+      {/* Global Premium Glass Offer Card */}
+      <OfferTag />
 
-        {/* Service detail pages */}
+      {/* Website Routes */}
+      <Routes>
+
+        {/* Home Page */}
+        <Route
+          path="/"
+          element={<MainWebsite />}
+        />
+
+        {/* Service Details */}
         <Route
           path="/services/:serviceId"
           element={
@@ -85,7 +101,7 @@ function App() {
           }
         />
 
-        {/* Individual country detail pages */}
+        {/* Country Details */}
         <Route
           path="/destinations/:countryName"
           element={
@@ -97,7 +113,7 @@ function App() {
           }
         />
 
-        {/* Page not found */}
+        {/* 404 Page */}
         <Route
           path="*"
           element={
@@ -106,16 +122,21 @@ function App() {
 
               <main className="not-found-page">
                 <h1>Page Not Found</h1>
+
                 <p>
                   The page you're looking for doesn't exist.
                 </p>
-                <a href="/">Back to Home</a>
+
+                <a href="/">
+                  Back to Home
+                </a>
               </main>
 
               <Footer />
             </>
           }
         />
+
       </Routes>
     </BrowserRouter>
   );

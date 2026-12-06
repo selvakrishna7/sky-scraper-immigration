@@ -1,0 +1,253 @@
+.glass-offer {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+    width: 340px;
+    padding: 20px;
+    overflow: hidden;
+    z-index: 999999;
+  
+    background: linear-gradient(
+      135deg,
+      rgba(16, 30, 55, 0.97),
+      rgba(5, 13, 29, 0.98)
+    );
+  
+    border: 1px solid rgba(220, 183, 105, 0.5);
+    border-radius: 18px;
+  
+    box-shadow:
+      0 15px 45px rgba(0, 0, 0, 0.35),
+      inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+  
+    animation: glassOfferIn 0.65s ease both;
+    isolation: isolate;
+  }
+  
+  .glass-offer-glow {
+    position: absolute;
+    width: 180px;
+    height: 180px;
+    right: -90px;
+    top: -100px;
+    border-radius: 50%;
+    background: rgba(224, 183, 103, 0.16);
+    filter: blur(35px);
+    pointer-events: none;
+    z-index: -1;
+  }
+  
+  .glass-offer-close {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    width: 28px;
+    height: 28px;
+    display: grid;
+    place-items: center;
+  
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 50%;
+    background: rgba(255,255,255,0.08);
+    color: #fff;
+    cursor: pointer;
+    z-index: 3;
+  }
+  
+  .glass-offer-close:hover {
+    background: rgba(255,255,255,0.2);
+  }
+  
+  .glass-offer-top {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #e9c981;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+  }
+  
+  .glass-offer-icon {
+    width: 25px;
+    height: 25px;
+    display: grid;
+    place-items: center;
+    background: rgba(222, 184, 108, 0.13);
+    border: 1px solid rgba(222, 184, 108, 0.3);
+    border-radius: 7px;
+  }
+  
+  .glass-offer-main {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    margin: 17px 0;
+  }
+  
+  .glass-offer-discount {
+    display: flex;
+    align-items: center;
+    color: #f3d28d;
+  }
+  
+  .glass-offer-discount > span {
+    font-size: 70px;
+    line-height: 0.9;
+    font-weight: 800;
+    letter-spacing: -6px;
+  
+    background: linear-gradient(
+      180deg,
+      #fff4d3,
+      #d6a34b
+    );
+  
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  
+  .glass-offer-discount div {
+    display: flex;
+    flex-direction: column;
+    margin-left: 5px;
+  }
+  
+  .glass-offer-discount strong {
+    font-size: 25px;
+    line-height: 1;
+  }
+  
+  .glass-offer-discount small {
+    color: #fff;
+    font-size: 13px;
+    font-weight: 800;
+  }
+  
+  .glass-offer-details h3 {
+    color: #fff;
+    font-size: 13px;
+    line-height: 1.5;
+    margin: 0 0 5px;
+  }
+  
+  .glass-offer-details p {
+    color: #b8c4d6;
+    font-size: 10px;
+    line-height: 1.6;
+    margin: 0;
+  }
+  
+  .glass-offer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    padding-top: 13px;
+    border-top: 1px solid rgba(255,255,255,0.12);
+  }
+  
+  .glass-offer-brand {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    color: #fff;
+    font-size: 9px;
+    letter-spacing: 1px;
+    font-weight: 700;
+  }
+  
+  .glass-offer-brand b {
+    color: #c6a66b;
+    font-size: 8px;
+  }
+  
+  .glass-offer-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    padding: 10px 12px;
+    border-radius: 7px;
+    background: linear-gradient(135deg, #f3d99e, #c99a48);
+    color: #101a2c;
+    text-decoration: none;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 0.7px;
+    white-space: nowrap;
+    transition: transform 0.25s ease;
+  }
+  
+  .glass-offer-button:hover {
+    transform: translateY(-2px);
+  }
+  
+  @keyframes glassOfferIn {
+    from {
+      opacity: 0;
+      transform: translateY(25px);
+    }
+  
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+  /* TABLET */
+  @media (max-width: 768px) {
+    .glass-offer {
+      right: 14px;
+      bottom: 16px;
+      width: min(320px, calc(100vw - 28px));
+      padding: 17px;
+    }
+  }
+  
+  /* MOBILE */
+  @media (max-width: 480px) {
+    .glass-offer {
+      right: 10px;
+      bottom: 12px;
+      width: min(290px, calc(100vw - 20px));
+      padding: 15px;
+      border-radius: 14px;
+    }
+  
+    .glass-offer-main {
+      gap: 10px;
+      margin: 14px 0;
+    }
+  
+    .glass-offer-discount > span {
+      font-size: 60px;
+    }
+  
+    .glass-offer-discount strong {
+      font-size: 22px;
+    }
+  
+    .glass-offer-details h3 {
+      font-size: 12px;
+    }
+  
+    .glass-offer-details p {
+      font-size: 9px;
+    }
+  
+    .glass-offer-button {
+      padding: 9px 10px;
+      font-size: 8px;
+    }
+  }
+  
+  @media (prefers-reduced-motion: reduce) {
+    .glass-offer {
+      animation: none;
+    }
+  }
