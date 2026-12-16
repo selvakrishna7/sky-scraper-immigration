@@ -18,10 +18,10 @@ import Footer from "./components/Footer";
 import ServiceDetail from "./components/ServiceDetail";
 import CountryDetails from "./components/CountryDetails";
 import OfferTag from "./components/OfferTag";
-
+import Legal from "./pages/Legal";
 import "./App.css";
 
-// Scroll to top or requested section on route change
+// Scroll Handler
 function ScrollToTop() {
   const { pathname, hash } = useLocation();
 
@@ -38,7 +38,9 @@ function ScrollToTop() {
         }
       };
 
-      requestAnimationFrame(scrollToSection);
+      const timer = setTimeout(scrollToSection, 100);
+
+      return () => clearTimeout(timer);
     } else {
       window.scrollTo({
         top: 0,
@@ -74,13 +76,11 @@ function MainWebsite() {
 function App() {
   return (
     <BrowserRouter>
-      {/* Global Scroll Handler */}
+
       <ScrollToTop />
 
-      {/* Global Premium Glass Offer Card */}
       <OfferTag />
 
-      {/* Website Routes */}
       <Routes>
 
         {/* Home Page */}
@@ -113,6 +113,18 @@ function App() {
           }
         />
 
+        {/* Privacy Policy & Terms */}
+        <Route
+          path="/legal"
+          element={
+            <>
+              <Navbar />
+              <Legal />
+              <Footer />
+            </>
+          }
+        />
+
         {/* 404 Page */}
         <Route
           path="*"
@@ -138,6 +150,7 @@ function App() {
         />
 
       </Routes>
+
     </BrowserRouter>
   );
 }
