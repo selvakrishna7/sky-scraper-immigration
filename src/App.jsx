@@ -5,7 +5,7 @@ import {
   useLocation,
 } from "react-router-dom";
 
-import { useEffect } from "react";
+import { useEffect, useRef } from "react";
 
 import Navbar from "./components/Navbar";
 import Home from "./components/Home";
@@ -19,7 +19,28 @@ import ServiceDetail from "./components/ServiceDetail";
 import CountryDetails from "./components/CountryDetails";
 import OfferTag from "./components/OfferTag";
 import Legal from "./pages/Legal";
+
 import "./App.css";
+
+// Meta Pixel Page Tracker
+function MetaPixelTracker() {
+  const location = useLocation();
+  const isFirstPage = useRef(true);
+
+  useEffect(() => {
+    // Initial PageView is already tracked in index.html
+    if (isFirstPage.current) {
+      isFirstPage.current = false;
+      return;
+    }
+
+    if (window.fbq) {
+      window.fbq("track", "PageView");
+    }
+  }, [location.pathname, location.search, location.hash]);
+
+  return null;
+}
 
 // Scroll Handler
 function ScrollToTop() {
@@ -76,13 +97,13 @@ function MainWebsite() {
 function App() {
   return (
     <BrowserRouter>
+      <MetaPixelTracker />
 
       <ScrollToTop />
 
       <OfferTag />
 
       <Routes>
-
         {/* Home Page */}
         <Route
           path="/"
@@ -148,9 +169,7 @@ function App() {
             </>
           }
         />
-
       </Routes>
-
     </BrowserRouter>
   );
 }
